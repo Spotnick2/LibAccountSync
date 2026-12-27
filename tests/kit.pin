@@ -1,5 +1,5 @@
 # WowTestKit for these tests: the commit, and the client build to test against.
 # build: the build this library was last measured on (the realm check, 2026-11-20), the newest the kit has.
-sha=a9b2ee01084b9a8e05c11a72edb59a1245e428bc
+sha=44042d5166f22e655da3b3b9005875e64150d313
 build=71037
 api=2
